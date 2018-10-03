@@ -45,3 +45,10 @@ exercises/test-utils.js
 |    | [MAJOR] JSHintBear:
 |    | Unrecoverable syntax error. (60% scanned).
 
+
+sans-whitespace.diff
+https://clbin.com/86JvX
+
+with-whitespace.diff
+https://clbin.com/zi5dB
+
